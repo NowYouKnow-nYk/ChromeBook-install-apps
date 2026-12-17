@@ -33,7 +33,7 @@ set -euo pipefail
 DEBUG=0
 SILENT_APPS=""                      # ex. "firefox vscode thonny" pour installer sans menu
 INSTALL_CERT=1
-CERT_HOST="dl.20.doume.be/lycee/RIDF_CA.crt"   # cherché d'abord à côté du script (RIDF_CA.crt)
+CERT_HOST="dl.doume.be/lycee/RIDF_CA.crt"   # cherché d'abord à côté du script (RIDF_CA.crt)
 MIN_APPS=(wordcraft gridcraft deckcraft pdfcraft firefox brave vlc 7zip)
 ORG="storytold"
 export TMPDIR=/tmp                 # tous les fichiers temporaires vont dans /tmp
